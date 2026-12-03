@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:00:50+00:00",
+ "generated": "2026-12-03T05:00:59+00:00",
  "listings": [
   {
    "id": "43132467",
@@ -18228,87 +18228,6 @@
      {
       "points": -1,
       "text": "182 m to nearest supermarket"
-     }
-    ]
-   },
-   "details_failures": 0
-  },
-  {
-   "id": "80809316",
-   "title": "Lisztstraat 32",
-   "city": "Den Haag",
-   "wijk": "Loosduinen",
-   "neighbourhood": "Kom Loosduinen",
-   "url": "https://www.funda.nl/detail/koop/den-haag/appartement-lisztstraat-32/80809316/",
-   "price": 335000,
-   "living_area": 79,
-   "bedrooms": 2,
-   "energy_label": "D",
-   "published": "2026-07-22T14:31:21.944184+02:00",
-   "photo_url": "https://cloud.funda.nl/tiara-media/7c054a10-3f89-48c2-801e-fb3e952d8839/1eacb359-2d12-470e-9b6f-8d5864d4044e",
-   "search_name": "Den Haag",
-   "first_seen": "2026-09-28T19:49:44+00:00",
-   "last_seen": "2026-10-03",
-   "active": false,
-   "inactive_since": "2026-10-03",
-   "price_history": [
-    [
-     "2026-09-28",
-     335000
-    ]
-   ],
-   "details": {
-    "ownership": "Gemeentelijk eigendom belast met erfpacht",
-    "erfpacht": true,
-    "erfpacht_perpetual": false,
-    "is_apartment": true,
-    "floor": 0,
-    "floor_label": "Begane grond",
-    "year_built": 1933,
-    "balcony": false,
-    "outdoor_m2": null,
-    "garden": true,
-    "lift": false,
-    "vve_monthly": 100.0,
-    "vve_reserve_fund": true,
-    "vve_maintenance_plan": true,
-    "vve_registered": true,
-    "busy_road": false,
-    "monument": false,
-    "needs_work": false,
-    "move_in_ready": false,
-    "top_floor_hint": false,
-    "latitude": 52.054317,
-    "longitude": 4.234901,
-    "distance_to_supermarket_m": 119.10995625746662
-   },
-   "score": {
-    "points": 3,
-    "tier": "low",
-    "reasons": [
-     {
-      "points": -45,
-      "text": "erfpacht"
-     },
-     {
-      "points": -6,
-      "text": "energy label D"
-     },
-     {
-      "points": 4,
-      "text": "pre-war character (1933)"
-     },
-     {
-      "points": 3,
-      "text": "garden"
-     },
-     {
-      "points": -2,
-      "text": "€4,241/m² vs €4,157/m² typical"
-     },
-     {
-      "points": -1,
-      "text": "119 m to nearest supermarket"
      }
     ]
    },
