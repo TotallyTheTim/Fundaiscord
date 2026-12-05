@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:00:59+00:00",
+ "generated": "2026-12-05T01:45:26+00:00",
  "listings": [
   {
    "id": "43132467",
@@ -1717,95 +1717,6 @@
      {
       "points": -1,
       "text": "127 m to nearest supermarket"
-     }
-    ]
-   },
-   "details_failures": 0
-  },
-  {
-   "id": "44413072",
-   "title": "Dignaland 6",
-   "city": "Den Haag",
-   "wijk": "Mariahoeve en Marlot",
-   "neighbourhood": "Landen",
-   "url": "https://www.funda.nl/detail/koop/den-haag/appartement-dignaland-6/44413072/",
-   "price": 275000,
-   "living_area": 75,
-   "bedrooms": 2,
-   "energy_label": "E",
-   "published": "2026-07-06T14:56:08.957579+02:00",
-   "photo_url": "https://cloud.funda.nl/tiara-media/60fd1c55-913b-4710-a2f6-047a0efcd25b/53c72720-27d5-4ea5-bf50-b0e008297917",
-   "search_name": "Den Haag",
-   "first_seen": "2026-09-28T19:49:44+00:00",
-   "last_seen": "2026-10-05",
-   "active": false,
-   "inactive_since": "2026-10-05",
-   "price_history": [
-    [
-     "2026-09-28",
-     275000
-    ]
-   ],
-   "details": {
-    "ownership": "Gemeentelijke erfpacht (einddatum erfpacht: 31-12-2035)",
-    "erfpacht": true,
-    "erfpacht_perpetual": false,
-    "is_apartment": true,
-    "floor": 1,
-    "floor_label": "1e woonlaag",
-    "year_built": 1962,
-    "balcony": true,
-    "outdoor_m2": 8,
-    "garden": false,
-    "lift": false,
-    "vve_monthly": 264.28,
-    "vve_reserve_fund": true,
-    "vve_maintenance_plan": true,
-    "vve_registered": true,
-    "busy_road": false,
-    "monument": false,
-    "needs_work": true,
-    "move_in_ready": false,
-    "top_floor_hint": false,
-    "latitude": 52.09355,
-    "longitude": 4.3654766,
-    "distance_to_supermarket_m": 408.14460009013004
-   },
-   "score": {
-    "points": 0,
-    "tier": "low",
-    "reasons": [
-     {
-      "points": -45,
-      "text": "erfpacht"
-     },
-     {
-      "points": -20,
-      "text": "needs work"
-     },
-     {
-      "points": 12,
-      "text": "balcony or terrace, 8 m²"
-     },
-     {
-      "points": -12,
-      "text": "energy label E"
-     },
-     {
-      "points": 10,
-      "text": "€3,667/m² vs €4,157/m² typical"
-     },
-     {
-      "points": -4,
-      "text": "VvE €3.5/m² (no lift)"
-     },
-     {
-      "points": -4,
-      "text": "408 m to nearest supermarket"
-     },
-     {
-      "points": 3,
-      "text": "first floor"
      }
     ]
    },
@@ -5334,83 +5245,6 @@
      {
       "points": 3,
       "text": "top floor"
-     }
-    ]
-   },
-   "details_failures": 0
-  },
-  {
-   "id": "44505089",
-   "title": "Daltonstraat 46",
-   "city": "Den Haag",
-   "wijk": "Valkenboskwartier",
-   "neighbourhood": "Valkenboskwartier",
-   "url": "https://www.funda.nl/detail/koop/den-haag/appartement-daltonstraat-46/44505089/",
-   "price": 400000,
-   "living_area": 107,
-   "bedrooms": 2,
-   "energy_label": "D",
-   "published": "2026-09-14T16:53:20.255783+02:00",
-   "photo_url": "https://cloud.funda.nl/tiara-media/6b4b24a7-c451-4832-b8ee-b26e1dd4f463/1ca3467e-5fc0-465d-bc9c-c860b6c74536",
-   "search_name": "Den Haag",
-   "first_seen": "2026-09-28T19:49:44+00:00",
-   "last_seen": "2026-10-05",
-   "active": false,
-   "inactive_since": "2026-10-05",
-   "price_history": [
-    [
-     "2026-09-28",
-     400000
-    ]
-   ],
-   "details": {
-    "ownership": "Volle eigendom",
-    "erfpacht": false,
-    "erfpacht_perpetual": false,
-    "is_apartment": true,
-    "floor": 0,
-    "floor_label": "Begane grond",
-    "year_built": 1912,
-    "balcony": false,
-    "outdoor_m2": null,
-    "garden": true,
-    "lift": false,
-    "vve_monthly": 125.0,
-    "vve_reserve_fund": true,
-    "vve_maintenance_plan": false,
-    "vve_registered": true,
-    "busy_road": false,
-    "monument": false,
-    "needs_work": false,
-    "move_in_ready": false,
-    "top_floor_hint": false,
-    "latitude": 52.070744,
-    "longitude": 4.2768087,
-    "distance_to_supermarket_m": null
-   },
-   "score": {
-    "points": 53,
-    "tier": "ok",
-    "reasons": [
-     {
-      "points": 8,
-      "text": "€3,738/m² vs €4,157/m² typical"
-     },
-     {
-      "points": -6,
-      "text": "VvE has no maintenance plan"
-     },
-     {
-      "points": -6,
-      "text": "energy label D"
-     },
-     {
-      "points": 4,
-      "text": "pre-war character (1912)"
-     },
-     {
-      "points": 3,
-      "text": "garden"
      }
     ]
    },
