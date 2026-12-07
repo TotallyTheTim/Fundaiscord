@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:56:25+00:00",
+ "generated": "2026-12-07T00:09:16+00:00",
  "listings": [
   {
    "id": "43132467",
@@ -980,87 +980,6 @@
      {
       "points": 3,
       "text": "garden"
-     }
-    ]
-   },
-   "details_failures": 0
-  },
-  {
-   "id": "43377072",
-   "title": "Laan van Wateringse Veld 1583",
-   "city": "Den Haag",
-   "wijk": "Wateringse Veld",
-   "neighbourhood": "Zonne Veld",
-   "url": "https://www.funda.nl/detail/koop/den-haag/appartement-laan-van-wateringse-veld-1583/43377072/",
-   "price": 399500,
-   "living_area": 85,
-   "bedrooms": 2,
-   "energy_label": "A",
-   "published": "2026-03-13T01:00:01.723000+01:00",
-   "photo_url": "https://cloud.funda.nl/tiara-media/e18f9fea-6d0a-4854-b681-19c7fe90964d/525d016d-831e-405c-b6e9-f96975544cda",
-   "search_name": "Den Haag",
-   "first_seen": "2026-09-28T19:49:44+00:00",
-   "last_seen": "2026-10-06",
-   "active": false,
-   "inactive_since": "2026-10-07",
-   "price_history": [
-    [
-     "2026-09-28",
-     399500
-    ]
-   ],
-   "details": {
-    "ownership": "Gemeentelijke erfpacht",
-    "erfpacht": true,
-    "erfpacht_perpetual": true,
-    "is_apartment": true,
-    "floor": 2,
-    "floor_label": "2e woonlaag",
-    "year_built": 2002,
-    "balcony": true,
-    "outdoor_m2": 5,
-    "garden": false,
-    "lift": true,
-    "vve_monthly": 318.0,
-    "vve_reserve_fund": true,
-    "vve_maintenance_plan": true,
-    "vve_registered": true,
-    "busy_road": false,
-    "monument": false,
-    "needs_work": false,
-    "move_in_ready": false,
-    "top_floor_hint": false,
-    "latitude": 52.019215,
-    "longitude": 4.299304,
-    "distance_to_supermarket_m": 144.2051709507967
-   },
-   "score": {
-    "points": 29,
-    "tier": "low",
-    "reasons": [
-     {
-      "points": -25,
-      "text": "erfpacht (perpetual, bought off)"
-     },
-     {
-      "points": -11,
-      "text": "€4,700/m² vs €4,157/m² typical"
-     },
-     {
-      "points": 10,
-      "text": "energy label A"
-     },
-     {
-      "points": 8,
-      "text": "balcony or terrace, 5 m²"
-     },
-     {
-      "points": -2,
-      "text": "VvE €3.7/m² (lift halves this)"
-     },
-     {
-      "points": -1,
-      "text": "144 m to nearest supermarket"
      }
     ]
    },
@@ -3070,83 +2989,6 @@
      {
       "points": -2,
       "text": "216 m to nearest supermarket"
-     }
-    ]
-   },
-   "details_failures": 0
-  },
-  {
-   "id": "44442768",
-   "title": "Zegveldstraat 17",
-   "city": "Den Haag",
-   "wijk": "Leyenburg",
-   "neighbourhood": "Leyenburg",
-   "url": "https://www.funda.nl/detail/koop/den-haag/appartement-zegveldstraat-17/44442768/",
-   "price": 319500,
-   "living_area": 77,
-   "bedrooms": 3,
-   "energy_label": "C",
-   "published": "2026-07-31T11:39:13.276078+02:00",
-   "photo_url": "https://cloud.funda.nl/tiara-media/b4562e4c-eeb7-4165-b4b1-5624f523a831/430142be-e5bd-4cfe-9cd4-0ea0c5e56b7d",
-   "search_name": "Den Haag",
-   "first_seen": "2026-09-28T19:49:44+00:00",
-   "last_seen": "2026-10-06",
-   "active": false,
-   "inactive_since": "2026-10-07",
-   "price_history": [
-    [
-     "2026-09-28",
-     319500
-    ]
-   ],
-   "details": {
-    "ownership": "Volle eigendom",
-    "erfpacht": false,
-    "erfpacht_perpetual": false,
-    "is_apartment": true,
-    "floor": 0,
-    "floor_label": "Begane grond",
-    "year_built": 1938,
-    "balcony": false,
-    "outdoor_m2": null,
-    "garden": true,
-    "lift": false,
-    "vve_monthly": 100.0,
-    "vve_reserve_fund": true,
-    "vve_maintenance_plan": false,
-    "vve_registered": true,
-    "busy_road": false,
-    "monument": false,
-    "needs_work": false,
-    "move_in_ready": false,
-    "top_floor_hint": false,
-    "latitude": 52.057552,
-    "longitude": 4.272973,
-    "distance_to_supermarket_m": 281.8066565626088
-   },
-   "score": {
-    "points": 57,
-    "tier": "good",
-    "reasons": [
-     {
-      "points": 8,
-      "text": "3 bedrooms (room for an office)"
-     },
-     {
-      "points": -6,
-      "text": "VvE has no maintenance plan"
-     },
-     {
-      "points": 4,
-      "text": "pre-war character (1938)"
-     },
-     {
-      "points": 3,
-      "text": "garden"
-     },
-     {
-      "points": -2,
-      "text": "282 m to nearest supermarket"
      }
     ]
    },
@@ -19970,87 +19812,6 @@
      {
       "points": 3,
       "text": "€4,012/m² vs €4,157/m² typical"
-     }
-    ]
-   },
-   "details_failures": 0
-  },
-  {
-   "id": "80940326",
-   "title": "Eerbeeklaan 57",
-   "city": "Den Haag",
-   "wijk": "Rustenburg en Oostbroek",
-   "neighbourhood": "Oostbroek-Noord",
-   "url": "https://www.funda.nl/detail/koop/den-haag/appartement-eerbeeklaan-57/80940326/",
-   "price": 350000,
-   "living_area": 82,
-   "bedrooms": 2,
-   "energy_label": "A",
-   "published": "2026-09-02T05:00:03.751508+02:00",
-   "photo_url": "https://cloud.funda.nl/tiara-media/970f2c63-18ef-4b68-9e0e-f9d846d496dc/354182b2-a07b-4905-8f4e-8b798aa9d8b3",
-   "search_name": "Den Haag",
-   "first_seen": "2026-09-28T19:49:44+00:00",
-   "last_seen": "2026-10-06",
-   "active": false,
-   "inactive_since": "2026-10-07",
-   "price_history": [
-    [
-     "2026-09-28",
-     350000
-    ]
-   ],
-   "details": {
-    "ownership": "Volle eigendom",
-    "erfpacht": false,
-    "erfpacht_perpetual": false,
-    "is_apartment": true,
-    "floor": 3,
-    "floor_label": "3e woonlaag",
-    "year_built": 1927,
-    "balcony": true,
-    "outdoor_m2": 7,
-    "garden": false,
-    "lift": false,
-    "vve_monthly": 80.0,
-    "vve_reserve_fund": true,
-    "vve_maintenance_plan": true,
-    "vve_registered": true,
-    "busy_road": false,
-    "monument": false,
-    "needs_work": false,
-    "move_in_ready": true,
-    "top_floor_hint": false,
-    "latitude": 52.068283,
-    "longitude": 4.2840443,
-    "distance_to_supermarket_m": 146.95303826597328
-   },
-   "score": {
-    "points": 79,
-    "tier": "top",
-    "reasons": [
-     {
-      "points": 10,
-      "text": "balcony or terrace, 7 m²"
-     },
-     {
-      "points": 10,
-      "text": "energy label A"
-     },
-     {
-      "points": 8,
-      "text": "move-in ready"
-     },
-     {
-      "points": 4,
-      "text": "pre-war character (1927)"
-     },
-     {
-      "points": -2,
-      "text": "€4,268/m² vs €4,157/m² typical"
-     },
-     {
-      "points": -1,
-      "text": "147 m to nearest supermarket"
      }
     ]
    },
